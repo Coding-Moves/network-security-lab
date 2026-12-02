@@ -45,9 +45,14 @@ The PDF is rebuilt automatically every time something is merged. It has every pu
 
 ## Where to start
 
-1. Read the [Roadmap](ROADMAP.md) to see what's coming.
-2. Open `lessons/` and start from `00-getting-started`.
-3. Do the practical work at the end of each lesson.
+Start with the [beginner guide](docs/START_HERE.md). It explains what you need,
+the course's current progress, how to use the roadmap and PDF, and where it is
+safe to practise.
+
+1. Read the [Roadmap](ROADMAP.md) to see the published and planned lessons.
+2. Start with [What is computer networking?](lessons/00-getting-started/01-introduction/01-what-is-computer-networking.md).
+3. Do the practical work at the end of each lesson only on systems you own or
+   are authorized to use.
 
 ## Want to contribute?
 
